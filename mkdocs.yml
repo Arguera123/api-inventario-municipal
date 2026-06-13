@@ -1,0 +1,58 @@
+site_name: API Inventario Municipal
+site_description: Documentación oficial de la API REST para gestión de inventario municipal
+site_author: Oscar Argueta
+site_url: https://arguera.github.io/api-inventario-municipal/
+
+repo_name: Arguera/api-inventario-municipal
+repo_url: https://github.com/Arguera/api-inventario-municipal
+
+theme:
+  name: material
+  language: es
+  palette:
+    - scheme: default
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Cambiar a modo oscuro
+    - scheme: slate
+      primary: teal
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - tables
+  - attr_list
+  - md_in_html
+
+nav:
+  - Inicio: index.md
+  - Guía de Inicio:
+      - Instalación: getting-started.md
+      - Autenticación: auth.md
+  - Referencia API:
+      - Endpoints de Activos: assets.md
